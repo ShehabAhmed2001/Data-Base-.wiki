@@ -1,4 +1,4 @@
-                                                            # Task 1
+# Task 1
 
 ## A big company has decided to store information about its projects and employees in a database. The company has wisely chosen to hire you as a database designer. Prepare an E-R diagram for this Company according to The following Description:
 
