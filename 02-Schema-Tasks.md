@@ -48,6 +48,7 @@
 
 ## Answer
 
+![image](https://github.com/user-attachments/assets/2db8d74b-61e8-4144-bed8-f9d2726d980d)
 
 # Task 6 
 
