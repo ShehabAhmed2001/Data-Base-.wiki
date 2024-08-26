@@ -17,3 +17,15 @@
 
 
 ## Answer 
+
+
+![image](https://github.com/user-attachments/assets/f643506b-0856-4af4-8b94-6ad9f2339c5c)
+
+
+# Task 3 
+
+![image](https://github.com/user-attachments/assets/29ce06fa-b275-4f10-9dc7-28c25f70f9bf)
+
+
+## Answer
+
