@@ -29,3 +29,28 @@
 
 ## Answer
 
+![image](https://github.com/user-attachments/assets/752e149e-8db6-4feb-b67c-99e92d52ae33)
+
+
+# Task 4 
+
+![image](https://github.com/user-attachments/assets/b960fb60-7795-4ac0-95bf-1713e433052b)
+
+
+## Answer
+
+
+# Task 5 
+
+![image](https://github.com/user-attachments/assets/3766545d-8bdb-489d-b123-4b2d2ca1393b)
+
+## Answer
+
+
+# Task 6 
+
+![image](https://github.com/user-attachments/assets/6e1fc69e-ef45-4c82-b8bc-c793546b6b45)
+
+
+## Answer
+
