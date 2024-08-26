@@ -8,3 +8,12 @@
 
 ## Answer
 
+![image](https://github.com/user-attachments/assets/4ad5333f-f53d-40ae-b5d2-54af349ddc44)
+
+
+# Task 2 
+
+![image](https://github.com/user-attachments/assets/e43d1f42-4fd5-4e23-b64c-05f19e68a32d)
+
+
+## Answer 
